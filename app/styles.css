@@ -1,0 +1,74 @@
+:root {
+  --bg: #07111f;
+  --panel: rgba(10, 20, 36, 0.9);
+  --panel-border: rgba(120, 160, 255, 0.18);
+  --text: #ecf3ff;
+  --muted: #8ea7c6;
+  --left: #5eead4;
+  --right: #ff7a90;
+  --accent: #7aa2ff;
+  --gold: #ffcb6b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(94,234,212,0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(122,162,255,0.18), transparent 22%),
+    linear-gradient(180deg, #07111f 0%, #091523 100%);
+  color: var(--text);
+}
+.shell { max-width: 1420px; margin: 0 auto; padding: 28px; }
+.hero {
+  display: flex; justify-content: space-between; gap: 24px; align-items: flex-start; margin-bottom: 22px;
+}
+.hero h1 { font-size: 44px; line-height: 1.02; margin: 8px 0 12px; max-width: 760px; }
+.hero p { color: var(--muted); font-size: 18px; max-width: 720px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.18em; color: var(--left); font-size: 12px; font-weight: 700; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; max-width: 320px; }
+.pill { background: rgba(122,162,255,0.12); border: 1px solid rgba(122,162,255,0.26); color: #d8e4ff; padding: 8px 12px; border-radius: 999px; font-size: 13px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 18px;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.22);
+}
+.controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 16px; margin-bottom: 20px; }
+label { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 6px; }
+select {
+  width: 100%; background: rgba(255,255,255,0.05); color: var(--text); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px; padding: 12px 14px; font-size: 14px;
+}
+.arena-grid { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(320px, 0.95fr); gap: 20px; }
+.stage-card { padding: 18px; }
+.stage-header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; margin-bottom: 14px; }
+.stage-header h2, .inspect-card h3, .notes-card h3 { margin: 0 0 6px; }
+.stage-header p, .inspect-card p, .notes-card p { margin: 0; color: var(--muted); }
+.winner-badge {
+  padding: 10px 14px; border-radius: 999px; border: 1px solid rgba(255,203,107,0.35);
+  background: rgba(255,203,107,0.12); color: var(--gold); font-weight: 700; min-height: 40px;
+}
+.stage-wrap { position: relative; aspect-ratio: 612 / 792; width: 100%; background: #101828; border-radius: 14px; overflow: hidden; }
+#pageImage, #overlaySvg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#pageImage { object-fit: contain; background: white; }
+#overlaySvg { pointer-events: none; }
+.side-panel { display: grid; grid-template-rows: auto auto auto auto; gap: 16px; }
+.metric-card, .inspect-card, .notes-card { padding: 16px; }
+.metric-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.metric-name { font-weight: 700; font-size: 18px; }
+.metric-score { font-size: 28px; font-weight: 800; }
+.metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.metric-chip { padding: 12px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); }
+.metric-chip strong { display: block; font-size: 18px; margin-top: 4px; }
+.inspect-grid { display: grid; gap: 12px; }
+.inspect-model { padding: 12px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); }
+.inspect-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 6px; }
+.inspect-text { font-size: 14px; line-height: 1.5; }
+.inspect-box { color: var(--muted); font-size: 12px; margin-top: 8px; }
+.legend-row { display: flex; gap: 12px; margin-top: 10px; color: var(--muted); font-size: 12px; }
+.legend-swatch { width: 12px; height: 12px; border-radius: 999px; display: inline-block; margin-right: 6px; }
+@media (max-width: 1100px) {
+  .hero, .arena-grid { grid-template-columns: 1fr; display: grid; }
+  .controls { grid-template-columns: 1fr; }
+}

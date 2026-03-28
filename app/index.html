@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PageArena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div>
+          <div class="eyebrow">PageArena</div>
+          <h1>OCR model battles on the page, not in a spreadsheet.</h1>
+          <p>
+            Compare how contenders read the exact same page region. Built for OCR /
+            Document AI teams who are tired of screenshot roulette.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <div class="pill">GLM-OCR</div>
+          <div class="pill">PaddleOCR-VL</div>
+          <div class="pill">Qwen2.5-VL</div>
+          <div class="pill">LiteParse</div>
+        </div>
+      </header>
+
+      <section class="controls card">
+        <div>
+          <label for="leftSelect">Left contender</label>
+          <select id="leftSelect"></select>
+        </div>
+        <div>
+          <label for="rightSelect">Right contender</label>
+          <select id="rightSelect"></select>
+        </div>
+        <div>
+          <label for="overlayToggle">Overlay</label>
+          <select id="overlayToggle">
+            <option value="both">Both</option>
+            <option value="left">Left only</option>
+            <option value="right">Right only</option>
+            <option value="none">None</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="arena-grid">
+        <div class="card stage-card">
+          <div class="stage-header">
+            <div>
+              <h2>Battle stage</h2>
+              <p>Click any region on the page to inspect what each contender saw there.</p>
+            </div>
+            <div id="winnerBadge" class="winner-badge"></div>
+          </div>
+          <div class="stage-wrap">
+            <img id="pageImage" alt="Document page" src="../../boxtape/samples/liteparse/page_1.png" />
+            <svg id="overlaySvg" viewBox="0 0 612 792" preserveAspectRatio="none"></svg>
+          </div>
+        </div>
+
+        <div class="side-panel">
+          <div class="card metric-card" id="leftMetrics"></div>
+          <div class="card metric-card" id="rightMetrics"></div>
+          <div class="card inspect-card">
+            <h3>Region inspector</h3>
+            <p class="inspector-help">Click the page to compare the nearest region.</p>
+            <div id="inspectBody"></div>
+          </div>
+          <div class="card notes-card">
+            <h3>Builder note</h3>
+            <p>
+              Weird finding from this MVP: text-only diffs made both contenders look closer than they really were.
+              Once the comparison was forced back onto the original page surface, grounding drift became obvious.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

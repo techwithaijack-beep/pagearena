@@ -1,0 +1,4276 @@
+{
+  "page": {
+    "width": 612,
+    "height": 792,
+    "sourceImage": "../../boxtape/samples/liteparse/page_1.png",
+    "label": "Container Damage Assessment report page 1"
+  },
+  "models": [
+    {
+      "id": "liteparse-reference",
+      "label": "LiteParse reference",
+      "tagline": "Clean grounding baseline from the source fixture",
+      "score": 95,
+      "metrics": {
+        "grounding": 97,
+        "readingOrder": 94,
+        "smallText": 93,
+        "structure": 96
+      },
+      "items": [
+        {
+          "id": "box-0",
+          "text": "Final",
+          "x": 57.0,
+          "y": 89.25,
+          "width": 58.75,
+          "height": 22.5
+        },
+        {
+          "id": "box-1",
+          "text": "Report",
+          "x": 115.75,
+          "y": 89.25,
+          "width": 72.5,
+          "height": 22.5
+        },
+        {
+          "id": "box-2",
+          "text": "Container",
+          "x": 57.0,
+          "y": 127.5,
+          "width": 51.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-3",
+          "text": "Damage",
+          "x": 108.92,
+          "y": 127.5,
+          "width": 43.38,
+          "height": 10.5
+        },
+        {
+          "id": "box-4",
+          "text": "Assessment",
+          "x": 152.3,
+          "y": 127.5,
+          "width": 64.78,
+          "height": 10.5
+        },
+        {
+          "id": "box-5",
+          "text": "Use",
+          "x": 217.08,
+          "y": 127.5,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-6",
+          "text": "Case",
+          "x": 239.26,
+          "y": 127.5,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-7",
+          "text": "Requirement",
+          "x": 57.0,
+          "y": 143.25,
+          "width": 66.71,
+          "height": 10.5
+        },
+        {
+          "id": "box-8",
+          "text": "Analysis",
+          "x": 123.71,
+          "y": 143.25,
+          "width": 46.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-9",
+          "text": "and",
+          "x": 169.81,
+          "y": 143.25,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-10",
+          "text": "gotbots/LLM",
+          "x": 191.4,
+          "y": 143.25,
+          "width": 65.9,
+          "height": 10.5
+        },
+        {
+          "id": "box-11",
+          "text": "Solution",
+          "x": 257.29,
+          "y": 143.25,
+          "width": 44.91,
+          "height": 10.5
+        },
+        {
+          "id": "box-12",
+          "text": "Proposal",
+          "x": 302.2,
+          "y": 143.25,
+          "width": 44.93,
+          "height": 10.5
+        },
+        {
+          "id": "box-13",
+          "text": "1.",
+          "x": 57.0,
+          "y": 203.25,
+          "width": 18.34,
+          "height": 16.5
+        },
+        {
+          "id": "box-14",
+          "text": "Executive",
+          "x": 75.34,
+          "y": 203.25,
+          "width": 81.63,
+          "height": 16.5
+        },
+        {
+          "id": "box-15",
+          "text": "Summary",
+          "x": 156.97,
+          "y": 203.25,
+          "width": 75.2,
+          "height": 16.5
+        },
+        {
+          "id": "box-16",
+          "text": "The",
+          "x": 57.0,
+          "y": 246.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-17",
+          "text": "customer\u2019s",
+          "x": 78.01,
+          "y": 246.75,
+          "width": 53.88,
+          "height": 10.5
+        },
+        {
+          "id": "box-18",
+          "text": "immediate",
+          "x": 131.89,
+          "y": 246.75,
+          "width": 51.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-19",
+          "text": "question",
+          "x": 183.24,
+          "y": 246.75,
+          "width": 42.62,
+          "height": 10.5
+        },
+        {
+          "id": "box-20",
+          "text": "appears",
+          "x": 225.86,
+          "y": 246.75,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-21",
+          "text": "to",
+          "x": 266.72,
+          "y": 246.75,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-22",
+          "text": "be",
+          "x": 278.39,
+          "y": 246.75,
+          "width": 14.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-23",
+          "text": "about",
+          "x": 292.99,
+          "y": 246.75,
+          "width": 29.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-24",
+          "text": "how",
+          "x": 322.18,
+          "y": 246.75,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-25",
+          "text": "to",
+          "x": 344.36,
+          "y": 246.75,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-26",
+          "text": "interpret",
+          "x": 356.03,
+          "y": 246.75,
+          "width": 41.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-27",
+          "text": "and",
+          "x": 397.47,
+          "y": 246.75,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-28",
+          "text": "classify",
+          "x": 417.91,
+          "y": 246.75,
+          "width": 37.34,
+          "height": 10.5
+        },
+        {
+          "id": "box-29",
+          "text": "visible",
+          "x": 455.25,
+          "y": 246.75,
+          "width": 32.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-30",
+          "text": "container",
+          "x": 487.34,
+          "y": 246.75,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-31",
+          "text": "roof/interior",
+          "x": 57.0,
+          "y": 263.25,
+          "width": 56.02,
+          "height": 10.5
+        },
+        {
+          "id": "box-32",
+          "text": "defects",
+          "x": 113.02,
+          "y": 263.25,
+          "width": 36.77,
+          "height": 10.5
+        },
+        {
+          "id": "box-33",
+          "text": "shown",
+          "x": 149.79,
+          "y": 263.25,
+          "width": 33.27,
+          "height": 10.5
+        },
+        {
+          "id": "box-34",
+          "text": "in",
+          "x": 183.06,
+          "y": 263.25,
+          "width": 11.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-35",
+          "text": "sample",
+          "x": 194.15,
+          "y": 263.25,
+          "width": 36.77,
+          "height": 10.5
+        },
+        {
+          "id": "box-36",
+          "text": "photos,",
+          "x": 230.92,
+          "y": 263.25,
+          "width": 37.36,
+          "height": 10.5
+        },
+        {
+          "id": "box-37",
+          "text": "and",
+          "x": 268.28,
+          "y": 263.25,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-38",
+          "text": "how",
+          "x": 288.71,
+          "y": 263.25,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-39",
+          "text": "to",
+          "x": 310.89,
+          "y": 263.25,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-40",
+          "text": "align",
+          "x": 322.57,
+          "y": 263.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-41",
+          "text": "the",
+          "x": 347.67,
+          "y": 263.25,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-42",
+          "text": "description",
+          "x": 365.18,
+          "y": 263.25,
+          "width": 53.69,
+          "height": 10.5
+        },
+        {
+          "id": "box-43",
+          "text": "with",
+          "x": 418.88,
+          "y": 263.25,
+          "width": 21.59,
+          "height": 10.5
+        },
+        {
+          "id": "box-44",
+          "text": "ISO/CEDEX",
+          "x": 440.47,
+          "y": 263.25,
+          "width": 60.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-45",
+          "text": "standards.",
+          "x": 500.56,
+          "y": 263.25,
+          "width": 49.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-46",
+          "text": "However,",
+          "x": 57.0,
+          "y": 279.75,
+          "width": 46.69,
+          "height": 10.5
+        },
+        {
+          "id": "box-47",
+          "text": "the",
+          "x": 103.69,
+          "y": 279.75,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-48",
+          "text": "broader",
+          "x": 121.2,
+          "y": 279.75,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-49",
+          "text": "business",
+          "x": 160.31,
+          "y": 279.75,
+          "width": 44.36,
+          "height": 10.5
+        },
+        {
+          "id": "box-50",
+          "text": "need",
+          "x": 204.67,
+          "y": 279.75,
+          "width": 26.28,
+          "height": 10.5
+        },
+        {
+          "id": "box-51",
+          "text": "is",
+          "x": 230.94,
+          "y": 279.75,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-52",
+          "text": "not",
+          "x": 241.44,
+          "y": 279.75,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-53",
+          "text": "simply",
+          "x": 258.96,
+          "y": 279.75,
+          "width": 32.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-54",
+          "text": "image",
+          "x": 291.62,
+          "y": 279.75,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-55",
+          "text": "interpretation.",
+          "x": 323.14,
+          "y": 279.75,
+          "width": 66.93,
+          "height": 10.5
+        },
+        {
+          "id": "box-56",
+          "text": "The",
+          "x": 390.07,
+          "y": 279.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-57",
+          "text": "customer",
+          "x": 411.08,
+          "y": 279.75,
+          "width": 46.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-58",
+          "text": "is",
+          "x": 457.18,
+          "y": 279.75,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-59",
+          "text": "looking",
+          "x": 467.68,
+          "y": 279.75,
+          "width": 36.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-60",
+          "text": "for",
+          "x": 503.87,
+          "y": 279.75,
+          "width": 15.17,
+          "height": 10.5
+        },
+        {
+          "id": "box-61",
+          "text": "a",
+          "x": 519.04,
+          "y": 279.75,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-62",
+          "text": "structured",
+          "x": 57.0,
+          "y": 295.5,
+          "width": 49.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-63",
+          "text": "way",
+          "x": 106.6,
+          "y": 295.5,
+          "width": 21.59,
+          "height": 10.5
+        },
+        {
+          "id": "box-64",
+          "text": "to",
+          "x": 128.19,
+          "y": 295.5,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-65",
+          "text": "connect",
+          "x": 139.87,
+          "y": 295.5,
+          "width": 36.78,
+          "height": 10.5
+        },
+        {
+          "id": "box-66",
+          "text": "photos,",
+          "x": 179.57,
+          "y": 295.5,
+          "width": 40.83,
+          "height": 10.5
+        },
+        {
+          "id": "box-67",
+          "text": "operational",
+          "x": 220.39,
+          "y": 295.5,
+          "width": 59.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-68",
+          "text": "messages,",
+          "x": 279.9,
+          "y": 295.5,
+          "width": 56.62,
+          "height": 10.5
+        },
+        {
+          "id": "box-69",
+          "text": "standard",
+          "x": 336.52,
+          "y": 295.5,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-70",
+          "text": "references,",
+          "x": 383.78,
+          "y": 295.5,
+          "width": 58.95,
+          "height": 10.5
+        },
+        {
+          "id": "box-71",
+          "text": "and",
+          "x": 442.74,
+          "y": 295.5,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-72",
+          "text": "expert",
+          "x": 464.32,
+          "y": 295.5,
+          "width": 34.43,
+          "height": 10.5
+        },
+        {
+          "id": "box-73",
+          "text": "judgment",
+          "x": 498.76,
+          "y": 295.5,
+          "width": 47.24,
+          "height": 10.5
+        },
+        {
+          "id": "box-74",
+          "text": "into",
+          "x": 57.0,
+          "y": 312.0,
+          "width": 19.85,
+          "height": 10.5
+        },
+        {
+          "id": "box-75",
+          "text": "a",
+          "x": 76.85,
+          "y": 312.0,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-76",
+          "text": "repeatable",
+          "x": 85.6,
+          "y": 312.0,
+          "width": 52.54,
+          "height": 10.5
+        },
+        {
+          "id": "box-77",
+          "text": "workflow.",
+          "x": 138.14,
+          "y": 312.0,
+          "width": 43.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-78",
+          "text": "In",
+          "x": 57.0,
+          "y": 339.0,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-79",
+          "text": "practical",
+          "x": 68.67,
+          "y": 339.0,
+          "width": 42.02,
+          "height": 10.5
+        },
+        {
+          "id": "box-80",
+          "text": "terms,",
+          "x": 110.69,
+          "y": 339.0,
+          "width": 32.08,
+          "height": 10.5
+        },
+        {
+          "id": "box-81",
+          "text": "the",
+          "x": 142.77,
+          "y": 339.0,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-82",
+          "text": "customer",
+          "x": 160.29,
+          "y": 339.0,
+          "width": 46.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-83",
+          "text": "needs",
+          "x": 206.38,
+          "y": 339.0,
+          "width": 31.53,
+          "height": 10.5
+        },
+        {
+          "id": "box-84",
+          "text": "a",
+          "x": 237.91,
+          "y": 339.0,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-85",
+          "text": "solution",
+          "x": 246.67,
+          "y": 339.0,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-86",
+          "text": "that",
+          "x": 285.77,
+          "y": 339.0,
+          "width": 20.43,
+          "height": 10.5
+        },
+        {
+          "id": "box-87",
+          "text": "can:",
+          "x": 306.21,
+          "y": 339.0,
+          "width": 19.85,
+          "height": 10.5
+        },
+        {
+          "id": "box-88",
+          "text": "understand",
+          "x": 73.5,
+          "y": 366.75,
+          "width": 55.46,
+          "height": 10.5
+        },
+        {
+          "id": "box-89",
+          "text": "inspection-related",
+          "x": 128.96,
+          "y": 366.75,
+          "width": 85.8,
+          "height": 10.5
+        },
+        {
+          "id": "box-90",
+          "text": "requests",
+          "x": 214.76,
+          "y": 366.75,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-91",
+          "text": "from",
+          "x": 257.95,
+          "y": 366.75,
+          "width": 23.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-92",
+          "text": "chat/email/messages,",
+          "x": 281.86,
+          "y": 366.75,
+          "width": 101.54,
+          "height": 10.5
+        },
+        {
+          "id": "box-93",
+          "text": "interpret",
+          "x": 73.5,
+          "y": 383.25,
+          "width": 41.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-94",
+          "text": "defect",
+          "x": 114.94,
+          "y": 383.25,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-95",
+          "text": "photos",
+          "x": 146.46,
+          "y": 383.25,
+          "width": 34.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-96",
+          "text": "in",
+          "x": 180.9,
+          "y": 383.25,
+          "width": 11.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-97",
+          "text": "a",
+          "x": 191.99,
+          "y": 383.25,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-98",
+          "text": "structured",
+          "x": 200.75,
+          "y": 383.25,
+          "width": 49.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-99",
+          "text": "way,",
+          "x": 250.35,
+          "y": 383.25,
+          "width": 20.81,
+          "height": 10.5
+        },
+        {
+          "id": "box-100",
+          "text": "reference",
+          "x": 73.5,
+          "y": 399.75,
+          "width": 47.28,
+          "height": 10.5
+        },
+        {
+          "id": "box-101",
+          "text": "ISO/CEDEX",
+          "x": 120.78,
+          "y": 399.75,
+          "width": 60.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-102",
+          "text": "and",
+          "x": 180.87,
+          "y": 399.75,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-103",
+          "text": "internal",
+          "x": 201.31,
+          "y": 399.75,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-104",
+          "text": "standards",
+          "x": 238.66,
+          "y": 399.75,
+          "width": 49.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-105",
+          "text": "consistently,",
+          "x": 287.69,
+          "y": 399.75,
+          "width": 57.0,
+          "height": 10.5
+        },
+        {
+          "id": "box-106",
+          "text": "generate",
+          "x": 73.5,
+          "y": 415.5,
+          "width": 44.37,
+          "height": 10.5
+        },
+        {
+          "id": "box-107",
+          "text": "standardized",
+          "x": 117.87,
+          "y": 415.5,
+          "width": 63.04,
+          "height": 10.5
+        },
+        {
+          "id": "box-108",
+          "text": "defect",
+          "x": 180.91,
+          "y": 415.5,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-109",
+          "text": "descriptions,",
+          "x": 212.43,
+          "y": 415.5,
+          "width": 58.94,
+          "height": 10.5
+        },
+        {
+          "id": "box-110",
+          "text": "recommend",
+          "x": 73.5,
+          "y": 432.0,
+          "width": 58.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-111",
+          "text": "next",
+          "x": 131.85,
+          "y": 432.0,
+          "width": 22.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-112",
+          "text": "inspection/repair",
+          "x": 154.62,
+          "y": 432.0,
+          "width": 79.96,
+          "height": 10.5
+        },
+        {
+          "id": "box-113",
+          "text": "actions,",
+          "x": 234.58,
+          "y": 432.0,
+          "width": 36.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-114",
+          "text": "produce",
+          "x": 73.5,
+          "y": 448.5,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-115",
+          "text": "customer-facing",
+          "x": 114.36,
+          "y": 448.5,
+          "width": 77.61,
+          "height": 10.5
+        },
+        {
+          "id": "box-116",
+          "text": "or",
+          "x": 191.97,
+          "y": 448.5,
+          "width": 12.25,
+          "height": 10.5
+        },
+        {
+          "id": "box-117",
+          "text": "internal",
+          "x": 204.23,
+          "y": 448.5,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-118",
+          "text": "response",
+          "x": 241.58,
+          "y": 448.5,
+          "width": 46.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-119",
+          "text": "drafts",
+          "x": 287.69,
+          "y": 448.5,
+          "width": 29.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-120",
+          "text": "quickly.",
+          "x": 316.87,
+          "y": 448.5,
+          "width": 34.23,
+          "height": 10.5
+        },
+        {
+          "id": "box-121",
+          "text": "A",
+          "x": 57.0,
+          "y": 476.25,
+          "width": 9.34,
+          "height": 10.5
+        },
+        {
+          "id": "box-122",
+          "text": "suitable",
+          "x": 66.34,
+          "y": 476.25,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-123",
+          "text": "approach",
+          "x": 105.45,
+          "y": 476.25,
+          "width": 46.7,
+          "height": 10.5
+        },
+        {
+          "id": "box-124",
+          "text": "is",
+          "x": 152.15,
+          "y": 476.25,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-125",
+          "text": "to",
+          "x": 162.65,
+          "y": 476.25,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-126",
+          "text": "build",
+          "x": 174.33,
+          "y": 476.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-127",
+          "text": "a",
+          "x": 199.43,
+          "y": 476.25,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-128",
+          "text": "multimodal",
+          "x": 208.18,
+          "y": 476.25,
+          "width": 58.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-129",
+          "text": "inspection",
+          "x": 267.1,
+          "y": 476.25,
+          "width": 55.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-130",
+          "text": "copilot",
+          "x": 322.52,
+          "y": 476.25,
+          "width": 34.41,
+          "height": 10.5
+        },
+        {
+          "id": "box-131",
+          "text": "using",
+          "x": 359.86,
+          "y": 476.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-132",
+          "text": "gotbots",
+          "x": 387.88,
+          "y": 476.25,
+          "width": 41.41,
+          "height": 10.5
+        },
+        {
+          "id": "box-133",
+          "text": "+",
+          "x": 429.28,
+          "y": 476.25,
+          "width": 9.05,
+          "height": 10.5
+        },
+        {
+          "id": "box-134",
+          "text": "LLM",
+          "x": 438.33,
+          "y": 476.25,
+          "width": 21.57,
+          "height": 10.5
+        },
+        {
+          "id": "box-135",
+          "text": ",",
+          "x": 459.91,
+          "y": 476.25,
+          "width": 5.83,
+          "height": 10.5
+        },
+        {
+          "id": "box-136",
+          "text": "rather",
+          "x": 465.75,
+          "y": 476.25,
+          "width": 30.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-137",
+          "text": "than",
+          "x": 496.09,
+          "y": 476.25,
+          "width": 23.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-138",
+          "text": "a",
+          "x": 519.45,
+          "y": 476.25,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-139",
+          "text": "generic",
+          "x": 57.0,
+          "y": 492.75,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-140",
+          "text": "chatbot.",
+          "x": 94.35,
+          "y": 492.75,
+          "width": 40.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-141",
+          "text": "The",
+          "x": 134.44,
+          "y": 492.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-142",
+          "text": "solution",
+          "x": 155.45,
+          "y": 492.75,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-143",
+          "text": "should",
+          "x": 194.56,
+          "y": 492.75,
+          "width": 33.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-144",
+          "text": "combine:",
+          "x": 228.42,
+          "y": 492.75,
+          "width": 42.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-145",
+          "text": "vision-based",
+          "x": 73.5,
+          "y": 521.25,
+          "width": 67.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-146",
+          "text": "image",
+          "x": 140.6,
+          "y": 521.25,
+          "width": 33.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-147",
+          "text": "understanding",
+          "x": 173.87,
+          "y": 521.25,
+          "width": 72.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-148",
+          "text": ",",
+          "x": 246.79,
+          "y": 521.25,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-149",
+          "text": "RAG-based",
+          "x": 73.5,
+          "y": 537.75,
+          "width": 60.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-150",
+          "text": "standard",
+          "x": 133.59,
+          "y": 537.75,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-151",
+          "text": "and",
+          "x": 180.85,
+          "y": 537.75,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-152",
+          "text": "knowledge",
+          "x": 202.44,
+          "y": 537.75,
+          "width": 57.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-153",
+          "text": "retrieval",
+          "x": 259.61,
+          "y": 537.75,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-154",
+          "text": ",",
+          "x": 300.48,
+          "y": 537.75,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-155",
+          "text": "workflow",
+          "x": 73.5,
+          "y": 553.5,
+          "width": 48.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-156",
+          "text": "orchestration",
+          "x": 121.92,
+          "y": 553.5,
+          "width": 70.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-157",
+          "text": "through",
+          "x": 191.93,
+          "y": 553.5,
+          "width": 42.57,
+          "height": 10.5
+        },
+        {
+          "id": "box-158",
+          "text": "gotbots",
+          "x": 234.5,
+          "y": 553.5,
+          "width": 38.49,
+          "height": 10.5
+        },
+        {
+          "id": "box-159",
+          "text": ",",
+          "x": 273.0,
+          "y": 553.5,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-160",
+          "text": "human",
+          "x": 73.5,
+          "y": 570.0,
+          "width": 37.33,
+          "height": 10.5
+        },
+        {
+          "id": "box-161",
+          "text": "review",
+          "x": 110.83,
+          "y": 570.0,
+          "width": 35.61,
+          "height": 10.5
+        },
+        {
+          "id": "box-162",
+          "text": "for",
+          "x": 146.44,
+          "y": 570.0,
+          "width": 16.91,
+          "height": 10.5
+        },
+        {
+          "id": "box-163",
+          "text": "high-risk",
+          "x": 163.35,
+          "y": 570.0,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-164",
+          "text": "or",
+          "x": 210.61,
+          "y": 570.0,
+          "width": 13.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-165",
+          "text": "final",
+          "x": 224.03,
+          "y": 570.0,
+          "width": 24.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-166",
+          "text": "external",
+          "x": 248.53,
+          "y": 570.0,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-167",
+          "text": "outputs",
+          "x": 291.72,
+          "y": 570.0,
+          "width": 38.49,
+          "height": 10.5
+        },
+        {
+          "id": "box-168",
+          "text": ".",
+          "x": 330.21,
+          "y": 570.0,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-169",
+          "text": "The",
+          "x": 57.0,
+          "y": 598.5,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-170",
+          "text": "recommended",
+          "x": 78.01,
+          "y": 598.5,
+          "width": 70.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-171",
+          "text": "delivery",
+          "x": 148.04,
+          "y": 598.5,
+          "width": 39.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-172",
+          "text": "model",
+          "x": 187.14,
+          "y": 598.5,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-173",
+          "text": "is",
+          "x": 218.66,
+          "y": 598.5,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-174",
+          "text": "a",
+          "x": 229.16,
+          "y": 598.5,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-175",
+          "text": "phased",
+          "x": 237.91,
+          "y": 598.5,
+          "width": 37.37,
+          "height": 10.5
+        },
+        {
+          "id": "box-176",
+          "text": "approach:",
+          "x": 275.28,
+          "y": 598.5,
+          "width": 46.7,
+          "height": 10.5
+        },
+        {
+          "id": "box-177",
+          "text": "1.",
+          "x": 61.82,
+          "y": 626.25,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-178",
+          "text": "MVP",
+          "x": 73.5,
+          "y": 626.25,
+          "width": 25.48,
+          "height": 10.5
+        },
+        {
+          "id": "box-179",
+          "text": "Copilot",
+          "x": 98.98,
+          "y": 626.25,
+          "width": 36.16,
+          "height": 10.5
+        }
+      ]
+    },
+    {
+      "id": "glm-ocr-sim",
+      "label": "GLM-OCR sim",
+      "tagline": "Looks good in text, drifts when you inspect regions",
+      "score": 88,
+      "metrics": {
+        "grounding": 84,
+        "readingOrder": 91,
+        "smallText": 87,
+        "structure": 89
+      },
+      "items": [
+        {
+          "id": "box-0",
+          "text": "Final",
+          "x": 57.0,
+          "y": 89.25,
+          "width": 64.75,
+          "height": 22.5
+        },
+        {
+          "id": "box-1",
+          "text": "Report",
+          "x": 115.75,
+          "y": 89.25,
+          "width": 72.5,
+          "height": 22.5
+        },
+        {
+          "id": "box-2",
+          "text": "Container",
+          "x": 57.0,
+          "y": 127.5,
+          "width": 51.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-3",
+          "text": "Damage",
+          "x": 108.92,
+          "y": 127.5,
+          "width": 43.38,
+          "height": 10.5
+        },
+        {
+          "id": "box-4",
+          "text": "Assessment",
+          "x": 152.3,
+          "y": 127.5,
+          "width": 64.78,
+          "height": 10.5
+        },
+        {
+          "id": "box-5",
+          "text": "Use",
+          "x": 217.08,
+          "y": 127.5,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-6",
+          "text": "Case",
+          "x": 239.26,
+          "y": 127.5,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-7",
+          "text": "Requirement",
+          "x": 57.0,
+          "y": 143.25,
+          "width": 66.71,
+          "height": 10.5
+        },
+        {
+          "id": "box-8",
+          "text": "Analysis",
+          "x": 123.71,
+          "y": 143.25,
+          "width": 46.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-12",
+          "text": "Proposal",
+          "x": 302.2,
+          "y": 143.25,
+          "width": 44.93,
+          "height": 10.5
+        },
+        {
+          "id": "box-13",
+          "text": "1.",
+          "x": 57.0,
+          "y": 203.25,
+          "width": 18.34,
+          "height": 16.5
+        },
+        {
+          "id": "box-14",
+          "text": "Executive",
+          "x": 75.34,
+          "y": 203.25,
+          "width": 81.63,
+          "height": 16.5
+        },
+        {
+          "id": "box-15",
+          "text": "Summary",
+          "x": 156.97,
+          "y": 203.25,
+          "width": 75.2,
+          "height": 16.5
+        },
+        {
+          "id": "box-16",
+          "text": "The",
+          "x": 57.0,
+          "y": 246.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-17",
+          "text": "customer\u2019s",
+          "x": 78.01,
+          "y": 246.75,
+          "width": 53.88,
+          "height": 10.5
+        },
+        {
+          "id": "box-18",
+          "text": "immediate",
+          "x": 131.89,
+          "y": 246.75,
+          "width": 51.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-19",
+          "text": "question",
+          "x": 183.24,
+          "y": 246.75,
+          "width": 42.62,
+          "height": 10.5
+        },
+        {
+          "id": "box-20",
+          "text": "appears",
+          "x": 229.86,
+          "y": 248.75,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-21",
+          "text": "to",
+          "x": 270.72,
+          "y": 248.75,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-22",
+          "text": "be",
+          "x": 282.39,
+          "y": 248.75,
+          "width": 14.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-23",
+          "text": "about",
+          "x": 296.99,
+          "y": 248.75,
+          "width": 29.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-24",
+          "text": "how",
+          "x": 326.18,
+          "y": 248.75,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-25",
+          "text": "to",
+          "x": 348.36,
+          "y": 248.75,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-26",
+          "text": "interpret",
+          "x": 360.03,
+          "y": 248.75,
+          "width": 41.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-27",
+          "text": "and",
+          "x": 401.47,
+          "y": 248.75,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-28",
+          "text": "classify",
+          "x": 421.91,
+          "y": 248.75,
+          "width": 37.34,
+          "height": 10.5
+        },
+        {
+          "id": "box-29",
+          "text": "visible",
+          "x": 459.25,
+          "y": 248.75,
+          "width": 38.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-30",
+          "text": "container",
+          "x": 491.34,
+          "y": 248.75,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-31",
+          "text": "roof/interior",
+          "x": 61.0,
+          "y": 265.25,
+          "width": 56.02,
+          "height": 10.5
+        },
+        {
+          "id": "box-32",
+          "text": "defects",
+          "x": 117.02,
+          "y": 265.25,
+          "width": 36.77,
+          "height": 10.5
+        },
+        {
+          "id": "box-33",
+          "text": "shown",
+          "x": 153.79,
+          "y": 265.25,
+          "width": 33.27,
+          "height": 10.5
+        },
+        {
+          "id": "box-34",
+          "text": "in",
+          "x": 187.06,
+          "y": 265.25,
+          "width": 11.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-35",
+          "text": "sample",
+          "x": 198.15,
+          "y": 265.25,
+          "width": 36.77,
+          "height": 10.5
+        },
+        {
+          "id": "box-36",
+          "text": "photos,",
+          "x": 234.92,
+          "y": 265.25,
+          "width": 37.36,
+          "height": 10.5
+        },
+        {
+          "id": "box-37",
+          "text": "and",
+          "x": 272.28,
+          "y": 265.25,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-38",
+          "text": "how",
+          "x": 292.71,
+          "y": 265.25,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-39",
+          "text": "to",
+          "x": 314.89,
+          "y": 265.25,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-40",
+          "text": "align",
+          "x": 326.57,
+          "y": 265.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-41",
+          "text": "the",
+          "x": 347.67,
+          "y": 263.25,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-42",
+          "text": "description",
+          "x": 365.18,
+          "y": 263.25,
+          "width": 53.69,
+          "height": 10.5
+        },
+        {
+          "id": "box-43",
+          "text": "with",
+          "x": 418.88,
+          "y": 263.25,
+          "width": 21.59,
+          "height": 10.5
+        },
+        {
+          "id": "box-46",
+          "text": "However,",
+          "x": 57.0,
+          "y": 279.75,
+          "width": 46.69,
+          "height": 10.5
+        },
+        {
+          "id": "box-47",
+          "text": "the",
+          "x": 103.69,
+          "y": 279.75,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-48",
+          "text": "broader",
+          "x": 121.2,
+          "y": 279.75,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-49",
+          "text": "business",
+          "x": 160.31,
+          "y": 279.75,
+          "width": 44.36,
+          "height": 10.5
+        },
+        {
+          "id": "box-50",
+          "text": "need",
+          "x": 204.67,
+          "y": 279.75,
+          "width": 26.28,
+          "height": 10.5
+        },
+        {
+          "id": "box-51",
+          "text": "is",
+          "x": 230.94,
+          "y": 279.75,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-52",
+          "text": "not",
+          "x": 241.44,
+          "y": 279.75,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-53",
+          "text": "simply",
+          "x": 258.96,
+          "y": 279.75,
+          "width": 32.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-54",
+          "text": "image",
+          "x": 291.62,
+          "y": 279.75,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-55",
+          "text": "interpretation.",
+          "x": 323.14,
+          "y": 279.75,
+          "width": 66.93,
+          "height": 10.5
+        },
+        {
+          "id": "box-56",
+          "text": "The",
+          "x": 390.07,
+          "y": 279.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-57",
+          "text": "customer",
+          "x": 411.08,
+          "y": 279.75,
+          "width": 46.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-58",
+          "text": "is",
+          "x": 457.18,
+          "y": 279.75,
+          "width": 16.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-59",
+          "text": "looking",
+          "x": 467.68,
+          "y": 279.75,
+          "width": 36.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-60",
+          "text": "for",
+          "x": 503.87,
+          "y": 279.75,
+          "width": 15.17,
+          "height": 10.5
+        },
+        {
+          "id": "box-61",
+          "text": "a",
+          "x": 519.04,
+          "y": 279.75,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-62",
+          "text": "structured",
+          "x": 57.0,
+          "y": 295.5,
+          "width": 49.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-63",
+          "text": "way",
+          "x": 106.6,
+          "y": 295.5,
+          "width": 21.59,
+          "height": 10.5
+        },
+        {
+          "id": "box-64",
+          "text": "to",
+          "x": 128.19,
+          "y": 295.5,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-65",
+          "text": "connect",
+          "x": 139.87,
+          "y": 295.5,
+          "width": 36.78,
+          "height": 10.5
+        },
+        {
+          "id": "box-66",
+          "text": "photos,",
+          "x": 179.57,
+          "y": 295.5,
+          "width": 40.83,
+          "height": 10.5
+        },
+        {
+          "id": "box-67",
+          "text": "operational",
+          "x": 220.39,
+          "y": 295.5,
+          "width": 59.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-68",
+          "text": "messages,",
+          "x": 279.9,
+          "y": 295.5,
+          "width": 56.62,
+          "height": 10.5
+        },
+        {
+          "id": "box-69",
+          "text": "standard",
+          "x": 336.52,
+          "y": 295.5,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-70",
+          "text": "references,",
+          "x": 383.78,
+          "y": 295.5,
+          "width": 58.95,
+          "height": 10.5
+        },
+        {
+          "id": "box-71",
+          "text": "and",
+          "x": 442.74,
+          "y": 295.5,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-72",
+          "text": "expert",
+          "x": 464.32,
+          "y": 295.5,
+          "width": 34.43,
+          "height": 10.5
+        },
+        {
+          "id": "box-73",
+          "text": "judgment",
+          "x": 498.76,
+          "y": 295.5,
+          "width": 47.24,
+          "height": 10.5
+        },
+        {
+          "id": "box-74",
+          "text": "into",
+          "x": 57.0,
+          "y": 312.0,
+          "width": 19.85,
+          "height": 10.5
+        },
+        {
+          "id": "box-75",
+          "text": "a",
+          "x": 76.85,
+          "y": 312.0,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-76",
+          "text": "repeatable",
+          "x": 85.6,
+          "y": 312.0,
+          "width": 52.54,
+          "height": 10.5
+        },
+        {
+          "id": "box-77",
+          "text": "workflow.",
+          "x": 138.14,
+          "y": 312.0,
+          "width": 43.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-78",
+          "text": "In",
+          "x": 57.0,
+          "y": 339.0,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-79",
+          "text": "practical",
+          "x": 68.67,
+          "y": 339.0,
+          "width": 42.02,
+          "height": 10.5
+        },
+        {
+          "id": "box-80",
+          "text": "terms,",
+          "x": 110.69,
+          "y": 339.0,
+          "width": 32.08,
+          "height": 10.5
+        },
+        {
+          "id": "box-81",
+          "text": "the",
+          "x": 142.77,
+          "y": 339.0,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-82",
+          "text": "customer",
+          "x": 160.29,
+          "y": 339.0,
+          "width": 46.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-83",
+          "text": "needs",
+          "x": 206.38,
+          "y": 339.0,
+          "width": 31.53,
+          "height": 10.5
+        },
+        {
+          "id": "box-84",
+          "text": "a",
+          "x": 237.91,
+          "y": 339.0,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-85",
+          "text": "solution",
+          "x": 246.67,
+          "y": 339.0,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-86",
+          "text": "that",
+          "x": 285.77,
+          "y": 339.0,
+          "width": 20.43,
+          "height": 10.5
+        },
+        {
+          "id": "box-87",
+          "text": "can:",
+          "x": 306.21,
+          "y": 339.0,
+          "width": 25.85,
+          "height": 10.5
+        },
+        {
+          "id": "box-88",
+          "text": "understand",
+          "x": 73.5,
+          "y": 366.75,
+          "width": 55.46,
+          "height": 10.5
+        },
+        {
+          "id": "box-89",
+          "text": "inspection-related",
+          "x": 128.96,
+          "y": 366.75,
+          "width": 85.8,
+          "height": 10.5
+        },
+        {
+          "id": "box-90",
+          "text": "requests",
+          "x": 214.76,
+          "y": 366.75,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-91",
+          "text": "from",
+          "x": 257.95,
+          "y": 366.75,
+          "width": 23.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-92",
+          "text": "chat/email/messages,",
+          "x": 281.86,
+          "y": 366.75,
+          "width": 101.54,
+          "height": 10.5
+        },
+        {
+          "id": "box-93",
+          "text": "interpret",
+          "x": 73.5,
+          "y": 383.25,
+          "width": 41.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-94",
+          "text": "defect",
+          "x": 114.94,
+          "y": 383.25,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-95",
+          "text": "photos",
+          "x": 146.46,
+          "y": 383.25,
+          "width": 34.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-96",
+          "text": "in",
+          "x": 180.9,
+          "y": 383.25,
+          "width": 11.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-97",
+          "text": "a",
+          "x": 191.99,
+          "y": 383.25,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-98",
+          "text": "structured",
+          "x": 200.75,
+          "y": 383.25,
+          "width": 49.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-99",
+          "text": "way,",
+          "x": 250.35,
+          "y": 383.25,
+          "width": 20.81,
+          "height": 10.5
+        },
+        {
+          "id": "box-100",
+          "text": "reference",
+          "x": 73.5,
+          "y": 399.75,
+          "width": 47.28,
+          "height": 10.5
+        },
+        {
+          "id": "box-101",
+          "text": "ISO/CEDEX",
+          "x": 120.78,
+          "y": 399.75,
+          "width": 60.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-102",
+          "text": "and",
+          "x": 180.87,
+          "y": 399.75,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-103",
+          "text": "internal",
+          "x": 201.31,
+          "y": 399.75,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-104",
+          "text": "standards",
+          "x": 238.66,
+          "y": 399.75,
+          "width": 49.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-105",
+          "text": "consistently,",
+          "x": 287.69,
+          "y": 399.75,
+          "width": 57.0,
+          "height": 10.5
+        },
+        {
+          "id": "box-106",
+          "text": "generate",
+          "x": 73.5,
+          "y": 415.5,
+          "width": 44.37,
+          "height": 10.5
+        },
+        {
+          "id": "box-107",
+          "text": "standardized",
+          "x": 117.87,
+          "y": 415.5,
+          "width": 63.04,
+          "height": 10.5
+        },
+        {
+          "id": "box-108",
+          "text": "defect",
+          "x": 180.91,
+          "y": 415.5,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-109",
+          "text": "descriptions,",
+          "x": 212.43,
+          "y": 415.5,
+          "width": 58.94,
+          "height": 10.5
+        },
+        {
+          "id": "box-110",
+          "text": "recommend",
+          "x": 73.5,
+          "y": 432.0,
+          "width": 58.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-111",
+          "text": "next",
+          "x": 131.85,
+          "y": 432.0,
+          "width": 22.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-112",
+          "text": "inspection/repair",
+          "x": 154.62,
+          "y": 432.0,
+          "width": 79.96,
+          "height": 10.5
+        },
+        {
+          "id": "box-113",
+          "text": "actions,",
+          "x": 234.58,
+          "y": 432.0,
+          "width": 36.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-114",
+          "text": "produce",
+          "x": 73.5,
+          "y": 448.5,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-115",
+          "text": "customer-facing",
+          "x": 114.36,
+          "y": 448.5,
+          "width": 77.61,
+          "height": 10.5
+        },
+        {
+          "id": "box-116",
+          "text": "or",
+          "x": 191.97,
+          "y": 448.5,
+          "width": 18.25,
+          "height": 10.5
+        },
+        {
+          "id": "box-117",
+          "text": "internal",
+          "x": 204.23,
+          "y": 448.5,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-118",
+          "text": "response",
+          "x": 241.58,
+          "y": 448.5,
+          "width": 46.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-119",
+          "text": "drafts",
+          "x": 287.69,
+          "y": 448.5,
+          "width": 29.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-120",
+          "text": "quickly.",
+          "x": 316.87,
+          "y": 448.5,
+          "width": 34.23,
+          "height": 10.5
+        },
+        {
+          "id": "box-121",
+          "text": "A",
+          "x": 57.0,
+          "y": 476.25,
+          "width": 9.34,
+          "height": 10.5
+        },
+        {
+          "id": "box-122",
+          "text": "suitable",
+          "x": 66.34,
+          "y": 476.25,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-123",
+          "text": "approach",
+          "x": 105.45,
+          "y": 476.25,
+          "width": 46.7,
+          "height": 10.5
+        },
+        {
+          "id": "box-124",
+          "text": "is",
+          "x": 152.15,
+          "y": 476.25,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-125",
+          "text": "to",
+          "x": 162.65,
+          "y": 476.25,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-126",
+          "text": "build",
+          "x": 174.33,
+          "y": 476.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-127",
+          "text": "a",
+          "x": 199.43,
+          "y": 476.25,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-128",
+          "text": "multimodal",
+          "x": 208.18,
+          "y": 476.25,
+          "width": 58.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-129",
+          "text": "inspection",
+          "x": 267.1,
+          "y": 476.25,
+          "width": 55.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-130",
+          "text": "copilot",
+          "x": 322.52,
+          "y": 476.25,
+          "width": 34.41,
+          "height": 10.5
+        },
+        {
+          "id": "box-131",
+          "text": "using",
+          "x": 359.86,
+          "y": 476.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-132",
+          "text": "gotbots",
+          "x": 387.88,
+          "y": 476.25,
+          "width": 41.41,
+          "height": 10.5
+        },
+        {
+          "id": "box-133",
+          "text": "+",
+          "x": 429.28,
+          "y": 476.25,
+          "width": 9.05,
+          "height": 10.5
+        },
+        {
+          "id": "box-134",
+          "text": "LLM",
+          "x": 438.33,
+          "y": 476.25,
+          "width": 21.57,
+          "height": 10.5
+        },
+        {
+          "id": "box-135",
+          "text": ",",
+          "x": 459.91,
+          "y": 476.25,
+          "width": 5.83,
+          "height": 10.5
+        },
+        {
+          "id": "box-136",
+          "text": "rather",
+          "x": 465.75,
+          "y": 476.25,
+          "width": 30.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-137",
+          "text": "than",
+          "x": 496.09,
+          "y": 476.25,
+          "width": 23.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-138",
+          "text": "a",
+          "x": 519.45,
+          "y": 476.25,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-139",
+          "text": "generic",
+          "x": 57.0,
+          "y": 492.75,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-140",
+          "text": "chatbot.",
+          "x": 94.35,
+          "y": 492.75,
+          "width": 40.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-141",
+          "text": "The",
+          "x": 134.44,
+          "y": 492.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-142",
+          "text": "solution",
+          "x": 155.45,
+          "y": 492.75,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-143",
+          "text": "should",
+          "x": 194.56,
+          "y": 492.75,
+          "width": 33.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-144",
+          "text": "combine:",
+          "x": 228.42,
+          "y": 492.75,
+          "width": 42.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-145",
+          "text": "vision-based",
+          "x": 73.5,
+          "y": 521.25,
+          "width": 73.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-146",
+          "text": "image",
+          "x": 140.6,
+          "y": 521.25,
+          "width": 33.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-147",
+          "text": "understanding",
+          "x": 173.87,
+          "y": 521.25,
+          "width": 72.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-148",
+          "text": ",",
+          "x": 246.79,
+          "y": 521.25,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-149",
+          "text": "RAG-based",
+          "x": 73.5,
+          "y": 537.75,
+          "width": 60.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-150",
+          "text": "standard",
+          "x": 133.59,
+          "y": 537.75,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-151",
+          "text": "and",
+          "x": 180.85,
+          "y": 537.75,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-152",
+          "text": "knowledge",
+          "x": 202.44,
+          "y": 537.75,
+          "width": 57.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-153",
+          "text": "retrieval",
+          "x": 259.61,
+          "y": 537.75,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-154",
+          "text": ",",
+          "x": 300.48,
+          "y": 537.75,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-155",
+          "text": "workflow",
+          "x": 73.5,
+          "y": 553.5,
+          "width": 48.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-156",
+          "text": "orchestration",
+          "x": 121.92,
+          "y": 553.5,
+          "width": 70.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-157",
+          "text": "through",
+          "x": 191.93,
+          "y": 553.5,
+          "width": 42.57,
+          "height": 10.5
+        },
+        {
+          "id": "box-158",
+          "text": "gotbots",
+          "x": 234.5,
+          "y": 553.5,
+          "width": 38.49,
+          "height": 10.5
+        },
+        {
+          "id": "box-159",
+          "text": ",",
+          "x": 273.0,
+          "y": 553.5,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-160",
+          "text": "human",
+          "x": 73.5,
+          "y": 570.0,
+          "width": 37.33,
+          "height": 10.5
+        },
+        {
+          "id": "box-161",
+          "text": "review",
+          "x": 110.83,
+          "y": 570.0,
+          "width": 35.61,
+          "height": 10.5
+        },
+        {
+          "id": "box-162",
+          "text": "for",
+          "x": 146.44,
+          "y": 570.0,
+          "width": 16.91,
+          "height": 10.5
+        },
+        {
+          "id": "box-163",
+          "text": "high-risk",
+          "x": 163.35,
+          "y": 570.0,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-164",
+          "text": "or",
+          "x": 210.61,
+          "y": 570.0,
+          "width": 13.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-165",
+          "text": "final",
+          "x": 224.03,
+          "y": 570.0,
+          "width": 24.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-166",
+          "text": "external",
+          "x": 248.53,
+          "y": 570.0,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-167",
+          "text": "outputs",
+          "x": 291.72,
+          "y": 570.0,
+          "width": 38.49,
+          "height": 10.5
+        },
+        {
+          "id": "box-168",
+          "text": ".",
+          "x": 330.21,
+          "y": 570.0,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-169",
+          "text": "The",
+          "x": 57.0,
+          "y": 598.5,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-170",
+          "text": "recommended",
+          "x": 78.01,
+          "y": 598.5,
+          "width": 70.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-171",
+          "text": "delivery",
+          "x": 148.04,
+          "y": 598.5,
+          "width": 39.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-172",
+          "text": "model",
+          "x": 187.14,
+          "y": 598.5,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-173",
+          "text": "is",
+          "x": 218.66,
+          "y": 598.5,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-174",
+          "text": "a",
+          "x": 229.16,
+          "y": 598.5,
+          "width": 14.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-175",
+          "text": "phased",
+          "x": 237.91,
+          "y": 598.5,
+          "width": 37.37,
+          "height": 10.5
+        },
+        {
+          "id": "box-176",
+          "text": "approach:",
+          "x": 275.28,
+          "y": 598.5,
+          "width": 46.7,
+          "height": 10.5
+        },
+        {
+          "id": "box-177",
+          "text": "1.",
+          "x": 61.82,
+          "y": 626.25,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-178",
+          "text": "MVP",
+          "x": 73.5,
+          "y": 626.25,
+          "width": 25.48,
+          "height": 10.5
+        },
+        {
+          "id": "box-179",
+          "text": "Copilot",
+          "x": 98.98,
+          "y": 626.25,
+          "width": 36.16,
+          "height": 10.5
+        }
+      ]
+    },
+    {
+      "id": "paddleocr-vl-sim",
+      "label": "PaddleOCR-VL sim",
+      "tagline": "Strong overall, but fragments a few structural regions",
+      "score": 86,
+      "metrics": {
+        "grounding": 89,
+        "readingOrder": 85,
+        "smallText": 83,
+        "structure": 86
+      },
+      "items": [
+        {
+          "id": "box-0",
+          "text": "Final",
+          "x": 57.0,
+          "y": 89.25,
+          "width": 58.75,
+          "height": 22.5
+        },
+        {
+          "id": "box-1",
+          "text": "Report",
+          "x": 115.75,
+          "y": 89.25,
+          "width": 72.5,
+          "height": 22.5
+        },
+        {
+          "id": "box-2",
+          "text": "Container",
+          "x": 57.0,
+          "y": 127.5,
+          "width": 51.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-3",
+          "text": "Damage",
+          "x": 108.92,
+          "y": 127.5,
+          "width": 43.38,
+          "height": 10.5
+        },
+        {
+          "id": "box-4",
+          "text": "Assess-",
+          "x": 152.3,
+          "y": 127.5,
+          "width": 64.78,
+          "height": 10.5
+        },
+        {
+          "id": "box-5",
+          "text": "Use",
+          "x": 217.08,
+          "y": 127.5,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-6",
+          "text": "Case",
+          "x": 239.26,
+          "y": 127.5,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-7",
+          "text": "Requirement",
+          "x": 57.0,
+          "y": 143.25,
+          "width": 66.71,
+          "height": 10.5
+        },
+        {
+          "id": "box-8",
+          "text": "Analysis",
+          "x": 123.71,
+          "y": 143.25,
+          "width": 46.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-9",
+          "text": "and",
+          "x": 169.81,
+          "y": 143.25,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-10",
+          "text": "gotbots/LLM",
+          "x": 191.4,
+          "y": 143.25,
+          "width": 65.9,
+          "height": 10.5
+        },
+        {
+          "id": "box-11",
+          "text": "Solution",
+          "x": 257.29,
+          "y": 143.25,
+          "width": 44.91,
+          "height": 10.5
+        },
+        {
+          "id": "box-12",
+          "text": "Proposal",
+          "x": 302.2,
+          "y": 143.25,
+          "width": 44.93,
+          "height": 10.5
+        },
+        {
+          "id": "box-13",
+          "text": "1.",
+          "x": 57.0,
+          "y": 203.25,
+          "width": 18.34,
+          "height": 16.5
+        },
+        {
+          "id": "box-14",
+          "text": "Executive",
+          "x": 75.34,
+          "y": 203.25,
+          "width": 81.63,
+          "height": 16.5
+        },
+        {
+          "id": "box-15",
+          "text": "Summary",
+          "x": 156.97,
+          "y": 203.25,
+          "width": 75.2,
+          "height": 16.5
+        },
+        {
+          "id": "box-16",
+          "text": "The",
+          "x": 57.0,
+          "y": 246.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-17",
+          "text": "customer\u2019s",
+          "x": 78.01,
+          "y": 246.75,
+          "width": 53.88,
+          "height": 10.5
+        },
+        {
+          "id": "box-18",
+          "text": "immediate",
+          "x": 131.89,
+          "y": 246.75,
+          "width": 51.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-19",
+          "text": "question",
+          "x": 183.24,
+          "y": 246.75,
+          "width": 42.62,
+          "height": 10.5
+        },
+        {
+          "id": "box-20",
+          "text": "appears",
+          "x": 225.86,
+          "y": 246.75,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-21",
+          "text": "to",
+          "x": 266.72,
+          "y": 246.75,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-22",
+          "text": "be",
+          "x": 278.39,
+          "y": 246.75,
+          "width": 14.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-23",
+          "text": "about",
+          "x": 292.99,
+          "y": 246.75,
+          "width": 29.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-24",
+          "text": "how",
+          "x": 322.18,
+          "y": 246.75,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-25",
+          "text": "to",
+          "x": 344.36,
+          "y": 246.75,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-26",
+          "text": "interpret",
+          "x": 356.03,
+          "y": 246.75,
+          "width": 41.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-27",
+          "text": "and",
+          "x": 397.47,
+          "y": 246.75,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-28",
+          "text": "classify",
+          "x": 417.91,
+          "y": 246.75,
+          "width": 37.34,
+          "height": 10.5
+        },
+        {
+          "id": "box-29",
+          "text": "visible",
+          "x": 455.25,
+          "y": 246.75,
+          "width": 32.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-30",
+          "text": "container",
+          "x": 487.34,
+          "y": 246.75,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-31",
+          "text": "roof/interior",
+          "x": 57.0,
+          "y": 263.25,
+          "width": 56.02,
+          "height": 10.5
+        },
+        {
+          "id": "box-32",
+          "text": "defects",
+          "x": 113.02,
+          "y": 263.25,
+          "width": 36.77,
+          "height": 10.5
+        },
+        {
+          "id": "box-33",
+          "text": "shown",
+          "x": 149.79,
+          "y": 263.25,
+          "width": 33.27,
+          "height": 10.5
+        },
+        {
+          "id": "box-34",
+          "text": "in",
+          "x": 183.06,
+          "y": 263.25,
+          "width": 11.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-35",
+          "text": "sample",
+          "x": 194.15,
+          "y": 263.25,
+          "width": 36.77,
+          "height": 10.5
+        },
+        {
+          "id": "box-36",
+          "text": "photos,",
+          "x": 230.92,
+          "y": 263.25,
+          "width": 37.36,
+          "height": 10.5
+        },
+        {
+          "id": "box-37",
+          "text": "and",
+          "x": 268.28,
+          "y": 263.25,
+          "width": 20.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-38",
+          "text": "how",
+          "x": 288.71,
+          "y": 263.25,
+          "width": 22.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-39",
+          "text": "to",
+          "x": 310.89,
+          "y": 263.25,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-40",
+          "text": "align",
+          "x": 322.57,
+          "y": 263.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-41",
+          "text": "the",
+          "x": 347.67,
+          "y": 263.25,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-42",
+          "text": "description",
+          "x": 365.18,
+          "y": 263.25,
+          "width": 53.69,
+          "height": 10.5
+        },
+        {
+          "id": "box-43",
+          "text": "with",
+          "x": 418.88,
+          "y": 263.25,
+          "width": 21.59,
+          "height": 10.5
+        },
+        {
+          "id": "box-44",
+          "text": "ISO/CEDEX",
+          "x": 440.47,
+          "y": 263.25,
+          "width": 60.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-45",
+          "text": "standards.",
+          "x": 500.56,
+          "y": 263.25,
+          "width": 49.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-46",
+          "text": "However,",
+          "x": 57.0,
+          "y": 279.75,
+          "width": 46.69,
+          "height": 10.5
+        },
+        {
+          "id": "box-47",
+          "text": "the",
+          "x": 103.69,
+          "y": 279.75,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-48",
+          "text": "broader",
+          "x": 121.2,
+          "y": 279.75,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-49",
+          "text": "business",
+          "x": 160.31,
+          "y": 279.75,
+          "width": 44.36,
+          "height": 10.5
+        },
+        {
+          "id": "box-50",
+          "text": "need",
+          "x": 204.67,
+          "y": 279.75,
+          "width": 26.28,
+          "height": 10.5
+        },
+        {
+          "id": "box-51",
+          "text": "is",
+          "x": 230.94,
+          "y": 279.75,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-52",
+          "text": "not",
+          "x": 241.44,
+          "y": 279.75,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-53",
+          "text": "simply",
+          "x": 258.96,
+          "y": 279.75,
+          "width": 32.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-57",
+          "text": "customer",
+          "x": 411.08,
+          "y": 279.75,
+          "width": 46.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-58",
+          "text": "is",
+          "x": 457.18,
+          "y": 279.75,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-59",
+          "text": "looking",
+          "x": 467.68,
+          "y": 279.75,
+          "width": 36.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-60",
+          "text": "for",
+          "x": 503.87,
+          "y": 279.75,
+          "width": 15.17,
+          "height": 10.5
+        },
+        {
+          "id": "box-61",
+          "text": "a",
+          "x": 519.04,
+          "y": 279.75,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-62",
+          "text": "structured",
+          "x": 57.0,
+          "y": 295.5,
+          "width": 49.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-63",
+          "text": "way",
+          "x": 106.6,
+          "y": 295.5,
+          "width": 21.59,
+          "height": 10.5
+        },
+        {
+          "id": "box-64",
+          "text": "to",
+          "x": 128.19,
+          "y": 295.5,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-65",
+          "text": "connect",
+          "x": 139.87,
+          "y": 295.5,
+          "width": 36.78,
+          "height": 10.5
+        },
+        {
+          "id": "box-66",
+          "text": "photos,",
+          "x": 179.57,
+          "y": 295.5,
+          "width": 40.83,
+          "height": 10.5
+        },
+        {
+          "id": "box-67",
+          "text": "operational",
+          "x": 220.39,
+          "y": 295.5,
+          "width": 59.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-68",
+          "text": "messages,",
+          "x": 279.9,
+          "y": 295.5,
+          "width": 56.62,
+          "height": 10.5
+        },
+        {
+          "id": "box-69",
+          "text": "standard",
+          "x": 336.52,
+          "y": 295.5,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-70",
+          "text": "references,",
+          "x": 383.78,
+          "y": 299.0,
+          "width": 58.95,
+          "height": 10.5
+        },
+        {
+          "id": "box-71",
+          "text": "and",
+          "x": 442.74,
+          "y": 299.0,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-72",
+          "text": "expert",
+          "x": 464.32,
+          "y": 299.0,
+          "width": 34.43,
+          "height": 10.5
+        },
+        {
+          "id": "box-73",
+          "text": "judgment",
+          "x": 498.76,
+          "y": 299.0,
+          "width": 47.24,
+          "height": 10.5
+        },
+        {
+          "id": "box-74",
+          "text": "into",
+          "x": 57.0,
+          "y": 315.5,
+          "width": 19.85,
+          "height": 10.5
+        },
+        {
+          "id": "box-75",
+          "text": "a",
+          "x": 76.85,
+          "y": 315.5,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-76",
+          "text": "repeatable",
+          "x": 85.6,
+          "y": 315.5,
+          "width": 52.54,
+          "height": 10.5
+        },
+        {
+          "id": "box-77",
+          "text": "workflow.",
+          "x": 138.14,
+          "y": 315.5,
+          "width": 43.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-78",
+          "text": "In",
+          "x": 57.0,
+          "y": 342.5,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-79",
+          "text": "practical",
+          "x": 68.67,
+          "y": 342.5,
+          "width": 42.02,
+          "height": 10.5
+        },
+        {
+          "id": "box-80",
+          "text": "terms,",
+          "x": 110.69,
+          "y": 342.5,
+          "width": 32.08,
+          "height": 10.5
+        },
+        {
+          "id": "box-81",
+          "text": "the",
+          "x": 142.77,
+          "y": 342.5,
+          "width": 17.51,
+          "height": 10.5
+        },
+        {
+          "id": "box-82",
+          "text": "customer",
+          "x": 160.29,
+          "y": 342.5,
+          "width": 46.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-83",
+          "text": "needs",
+          "x": 206.38,
+          "y": 342.5,
+          "width": 31.53,
+          "height": 10.5
+        },
+        {
+          "id": "box-84",
+          "text": "a",
+          "x": 237.91,
+          "y": 342.5,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-85",
+          "text": "solution",
+          "x": 246.67,
+          "y": 342.5,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-86",
+          "text": "that",
+          "x": 285.77,
+          "y": 342.5,
+          "width": 20.43,
+          "height": 10.5
+        },
+        {
+          "id": "box-87",
+          "text": "can:",
+          "x": 306.21,
+          "y": 342.5,
+          "width": 19.85,
+          "height": 10.5
+        },
+        {
+          "id": "box-88",
+          "text": "understand",
+          "x": 73.5,
+          "y": 370.25,
+          "width": 55.46,
+          "height": 10.5
+        },
+        {
+          "id": "box-89",
+          "text": "inspection-related",
+          "x": 128.96,
+          "y": 370.25,
+          "width": 85.8,
+          "height": 10.5
+        },
+        {
+          "id": "box-90",
+          "text": "requests",
+          "x": 214.76,
+          "y": 370.25,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-91",
+          "text": "from",
+          "x": 257.95,
+          "y": 370.25,
+          "width": 23.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-92",
+          "text": "chat/email/messages,",
+          "x": 281.86,
+          "y": 370.25,
+          "width": 101.54,
+          "height": 10.5
+        },
+        {
+          "id": "box-93",
+          "text": "interpret",
+          "x": 73.5,
+          "y": 386.75,
+          "width": 41.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-94",
+          "text": "defect",
+          "x": 114.94,
+          "y": 386.75,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-95",
+          "text": "photos",
+          "x": 146.46,
+          "y": 386.75,
+          "width": 34.44,
+          "height": 10.5
+        },
+        {
+          "id": "box-96",
+          "text": "in",
+          "x": 180.9,
+          "y": 383.25,
+          "width": 11.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-97",
+          "text": "a",
+          "x": 191.99,
+          "y": 383.25,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-98",
+          "text": "structured",
+          "x": 200.75,
+          "y": 383.25,
+          "width": 49.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-99",
+          "text": "way,",
+          "x": 250.35,
+          "y": 383.25,
+          "width": 20.81,
+          "height": 10.5
+        },
+        {
+          "id": "box-100",
+          "text": "reference",
+          "x": 73.5,
+          "y": 399.75,
+          "width": 47.28,
+          "height": 10.5
+        },
+        {
+          "id": "box-105",
+          "text": "consistently,",
+          "x": 287.69,
+          "y": 399.75,
+          "width": 57.0,
+          "height": 10.5
+        },
+        {
+          "id": "box-106",
+          "text": "generate",
+          "x": 73.5,
+          "y": 415.5,
+          "width": 44.37,
+          "height": 10.5
+        },
+        {
+          "id": "box-107",
+          "text": "standardized",
+          "x": 117.87,
+          "y": 415.5,
+          "width": 63.04,
+          "height": 10.5
+        },
+        {
+          "id": "box-108",
+          "text": "defect",
+          "x": 180.91,
+          "y": 415.5,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-109",
+          "text": "descriptions,",
+          "x": 212.43,
+          "y": 415.5,
+          "width": 58.94,
+          "height": 10.5
+        },
+        {
+          "id": "box-110",
+          "text": "recommend",
+          "x": 73.5,
+          "y": 432.0,
+          "width": 58.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-111",
+          "text": "next",
+          "x": 131.85,
+          "y": 432.0,
+          "width": 22.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-112",
+          "text": "inspection/repair",
+          "x": 154.62,
+          "y": 432.0,
+          "width": 79.96,
+          "height": 10.5
+        },
+        {
+          "id": "box-113",
+          "text": "actions,",
+          "x": 234.58,
+          "y": 432.0,
+          "width": 36.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-114",
+          "text": "produce",
+          "x": 73.5,
+          "y": 448.5,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-115",
+          "text": "customer-facing",
+          "x": 114.36,
+          "y": 448.5,
+          "width": 77.61,
+          "height": 10.5
+        },
+        {
+          "id": "box-116",
+          "text": "or",
+          "x": 191.97,
+          "y": 448.5,
+          "width": 12.25,
+          "height": 10.5
+        },
+        {
+          "id": "box-117",
+          "text": "internal",
+          "x": 204.23,
+          "y": 448.5,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-118",
+          "text": "response",
+          "x": 241.58,
+          "y": 448.5,
+          "width": 46.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-119",
+          "text": "drafts",
+          "x": 287.69,
+          "y": 448.5,
+          "width": 29.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-120",
+          "text": "quickly.",
+          "x": 316.87,
+          "y": 448.5,
+          "width": 34.23,
+          "height": 10.5
+        },
+        {
+          "id": "box-121",
+          "text": "A",
+          "x": 57.0,
+          "y": 476.25,
+          "width": 9.34,
+          "height": 10.5
+        },
+        {
+          "id": "box-122",
+          "text": "suitable",
+          "x": 66.34,
+          "y": 476.25,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-123",
+          "text": "approach",
+          "x": 105.45,
+          "y": 476.25,
+          "width": 46.7,
+          "height": 10.5
+        },
+        {
+          "id": "box-124",
+          "text": "is",
+          "x": 152.15,
+          "y": 476.25,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-125",
+          "text": "to",
+          "x": 162.65,
+          "y": 476.25,
+          "width": 11.67,
+          "height": 10.5
+        },
+        {
+          "id": "box-126",
+          "text": "build",
+          "x": 174.33,
+          "y": 476.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-127",
+          "text": "a",
+          "x": 199.43,
+          "y": 476.25,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-128",
+          "text": "multimodal",
+          "x": 208.18,
+          "y": 476.25,
+          "width": 58.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-129",
+          "text": "inspection",
+          "x": 267.1,
+          "y": 476.25,
+          "width": 55.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-130",
+          "text": "copilot",
+          "x": 322.52,
+          "y": 476.25,
+          "width": 34.41,
+          "height": 10.5
+        },
+        {
+          "id": "box-131",
+          "text": "using",
+          "x": 359.86,
+          "y": 476.25,
+          "width": 25.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-132",
+          "text": "gotbots",
+          "x": 387.88,
+          "y": 476.25,
+          "width": 41.41,
+          "height": 10.5
+        },
+        {
+          "id": "box-133",
+          "text": "+",
+          "x": 429.28,
+          "y": 476.25,
+          "width": 9.05,
+          "height": 10.5
+        },
+        {
+          "id": "box-134",
+          "text": "LLM",
+          "x": 438.33,
+          "y": 476.25,
+          "width": 21.57,
+          "height": 10.5
+        },
+        {
+          "id": "box-135",
+          "text": ",",
+          "x": 459.91,
+          "y": 476.25,
+          "width": 5.83,
+          "height": 10.5
+        },
+        {
+          "id": "box-136",
+          "text": "rather",
+          "x": 465.75,
+          "y": 476.25,
+          "width": 30.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-137",
+          "text": "than",
+          "x": 496.09,
+          "y": 476.25,
+          "width": 23.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-138",
+          "text": "a",
+          "x": 519.45,
+          "y": 476.25,
+          "width": 5.84,
+          "height": 10.5
+        },
+        {
+          "id": "box-139",
+          "text": "generic",
+          "x": 57.0,
+          "y": 492.75,
+          "width": 37.35,
+          "height": 10.5
+        },
+        {
+          "id": "box-140",
+          "text": "chatbot.",
+          "x": 94.35,
+          "y": 492.75,
+          "width": 40.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-141",
+          "text": "The",
+          "x": 134.44,
+          "y": 492.75,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-142",
+          "text": "solution",
+          "x": 155.45,
+          "y": 492.75,
+          "width": 39.11,
+          "height": 10.5
+        },
+        {
+          "id": "box-143",
+          "text": "should",
+          "x": 194.56,
+          "y": 492.75,
+          "width": 33.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-144",
+          "text": "combine:",
+          "x": 228.42,
+          "y": 492.75,
+          "width": 42.6,
+          "height": 10.5
+        },
+        {
+          "id": "box-145",
+          "text": "vision-based",
+          "x": 73.5,
+          "y": 521.25,
+          "width": 67.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-146",
+          "text": "image",
+          "x": 140.6,
+          "y": 521.25,
+          "width": 33.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-147",
+          "text": "understanding",
+          "x": 173.87,
+          "y": 521.25,
+          "width": 72.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-148",
+          "text": ",",
+          "x": 246.79,
+          "y": 521.25,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-149",
+          "text": "RAG-based",
+          "x": 73.5,
+          "y": 537.75,
+          "width": 60.09,
+          "height": 10.5
+        },
+        {
+          "id": "box-150",
+          "text": "standard",
+          "x": 133.59,
+          "y": 537.75,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-151",
+          "text": "and",
+          "x": 180.85,
+          "y": 537.75,
+          "width": 21.58,
+          "height": 10.5
+        },
+        {
+          "id": "box-152",
+          "text": "knowledge",
+          "x": 202.44,
+          "y": 537.75,
+          "width": 57.18,
+          "height": 10.5
+        },
+        {
+          "id": "box-153",
+          "text": "retrieval",
+          "x": 259.61,
+          "y": 537.75,
+          "width": 40.86,
+          "height": 10.5
+        },
+        {
+          "id": "box-154",
+          "text": ",",
+          "x": 300.48,
+          "y": 537.75,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-155",
+          "text": "workflow",
+          "x": 73.5,
+          "y": 553.5,
+          "width": 48.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-156",
+          "text": "orchestration",
+          "x": 121.92,
+          "y": 553.5,
+          "width": 70.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-157",
+          "text": "through",
+          "x": 191.93,
+          "y": 553.5,
+          "width": 42.57,
+          "height": 10.5
+        },
+        {
+          "id": "box-158",
+          "text": "gotbots",
+          "x": 234.5,
+          "y": 553.5,
+          "width": 38.49,
+          "height": 10.5
+        },
+        {
+          "id": "box-159",
+          "text": ",",
+          "x": 273.0,
+          "y": 553.5,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-160",
+          "text": "human",
+          "x": 73.5,
+          "y": 570.0,
+          "width": 37.33,
+          "height": 10.5
+        },
+        {
+          "id": "box-161",
+          "text": "review",
+          "x": 110.83,
+          "y": 570.0,
+          "width": 35.61,
+          "height": 10.5
+        },
+        {
+          "id": "box-162",
+          "text": "for",
+          "x": 146.44,
+          "y": 570.0,
+          "width": 16.91,
+          "height": 10.5
+        },
+        {
+          "id": "box-163",
+          "text": "high-risk",
+          "x": 163.35,
+          "y": 570.0,
+          "width": 47.26,
+          "height": 10.5
+        },
+        {
+          "id": "box-164",
+          "text": "or",
+          "x": 210.61,
+          "y": 570.0,
+          "width": 13.42,
+          "height": 10.5
+        },
+        {
+          "id": "box-165",
+          "text": "final",
+          "x": 224.03,
+          "y": 570.0,
+          "width": 24.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-166",
+          "text": "external",
+          "x": 248.53,
+          "y": 570.0,
+          "width": 43.19,
+          "height": 10.5
+        },
+        {
+          "id": "box-167",
+          "text": "outputs",
+          "x": 291.72,
+          "y": 570.0,
+          "width": 38.49,
+          "height": 10.5
+        },
+        {
+          "id": "box-168",
+          "text": ".",
+          "x": 330.21,
+          "y": 570.0,
+          "width": 2.92,
+          "height": 10.5
+        },
+        {
+          "id": "box-169",
+          "text": "Th3",
+          "x": 57.0,
+          "y": 598.5,
+          "width": 21.01,
+          "height": 10.5
+        },
+        {
+          "id": "box-170",
+          "text": "recommended",
+          "x": 78.01,
+          "y": 598.5,
+          "width": 70.03,
+          "height": 10.5
+        },
+        {
+          "id": "box-171",
+          "text": "delivery",
+          "x": 148.04,
+          "y": 598.5,
+          "width": 39.1,
+          "height": 10.5
+        },
+        {
+          "id": "box-172",
+          "text": "model",
+          "x": 187.14,
+          "y": 598.5,
+          "width": 31.52,
+          "height": 10.5
+        },
+        {
+          "id": "box-173",
+          "text": "is",
+          "x": 218.66,
+          "y": 598.5,
+          "width": 10.5,
+          "height": 10.5
+        },
+        {
+          "id": "box-174",
+          "text": "a",
+          "x": 229.16,
+          "y": 598.5,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-175",
+          "text": "phased",
+          "x": 237.91,
+          "y": 598.5,
+          "width": 37.37,
+          "height": 10.5
+        },
+        {
+          "id": "box-176",
+          "text": "approach:",
+          "x": 275.28,
+          "y": 598.5,
+          "width": 46.7,
+          "height": 10.5
+        },
+        {
+          "id": "box-177",
+          "text": "1.",
+          "x": 61.82,
+          "y": 626.25,
+          "width": 8.76,
+          "height": 10.5
+        },
+        {
+          "id": "box-178",
+          "text": "MVP",
+          "x": 73.5,
+          "y": 626.25,
+          "width": 25.48,
+          "height": 10.5
+        },
+        {
+          "id": "box-179",
+          "text": "Copilot",
+          "x": 98.98,
+          "y": 626.25,
+          "width": 36.16,
+          "height": 10.5
+        }
+      ]
+    }
+  ]
+}
