@@ -45,8 +45,21 @@ These are **demo fixtures**, not claims about actual production model quality.
 - static side-by-side arena UI
 - click-to-inspect region comparison
 - overlay boxes on the source document page
+- disagreement hotspot ranking so the most suspicious regions surface first
 - battle metrics cards
 - launch/social card generator output in `docs/`
+
+## New April 1 update: disagreement hotspots
+
+The newest upgrade adds a **disagreement hotspot rail**.
+
+Instead of clicking around randomly, PageArena now ranks the page regions where two contenders diverge most across:
+
+- text mismatch
+- grounding drift
+- structure split / fragmentation
+
+That sounds small, but it changes the workflow a lot: you can jump straight to the 3-6 places most likely to cause review pain, regression bugs, or false confidence in evals.
 
 ## Quick start
 

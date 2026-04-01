@@ -2,7 +2,7 @@
   "page": {
     "width": 612,
     "height": 792,
-    "sourceImage": "../../boxtape/samples/liteparse/page_1.png",
+    "sourceImage": "../docs/page_1.png",
     "label": "Container Damage Assessment report page 1"
   },
   "models": [

@@ -55,7 +55,7 @@
             <div id="winnerBadge" class="winner-badge"></div>
           </div>
           <div class="stage-wrap">
-            <img id="pageImage" alt="Document page" src="../../boxtape/samples/liteparse/page_1.png" />
+            <img id="pageImage" alt="Document page" src="../docs/page_1.png" />
             <svg id="overlaySvg" viewBox="0 0 612 792" preserveAspectRatio="none"></svg>
           </div>
         </div>
@@ -65,8 +65,13 @@
           <div class="card metric-card" id="rightMetrics"></div>
           <div class="card inspect-card">
             <h3>Region inspector</h3>
-            <p class="inspector-help">Click the page to compare the nearest region.</p>
+            <p class="inspector-help">Click the page or a hotspot to compare the nearest region.</p>
             <div id="inspectBody"></div>
+          </div>
+          <div class="card hotspot-card">
+            <h3>Disagreement hotspots</h3>
+            <p id="hotspotSummary" class="inspector-help">Loading disagreement map…</p>
+            <div id="hotspotBody"></div>
           </div>
           <div class="card notes-card">
             <h3>Builder note</h3>
